@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>米家智能变压 IH 电饭煲 4L · 使用说明书</title>
+<style>
+:root{
+  /* 喜茶 GO 风格令牌：白纸 + 黑字 + 一根黑线 */
+  --color-ink:#000000;
+  --color-text:#1A1A1A;
+  --color-text-2:#666666;
+  --color-text-3:#999999;
+  --color-line:#EBEBEB;
+  --color-bg:#FFFFFF;
+  --color-card:#F7F7F7;
+  --color-card-2:#F2F2F2;
+  --color-func-green:#0F8A43;
+  --font-cn:"PingFang SC","Noto Sans SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-num:"Neutra Text DemiAlt","DIN Alternate","Futura","PingFang SC",sans-serif;
+  --radius-btn:2px;
+  --hairline:.5px solid var(--line);
+  --ease:cubic-bezier(.25,.1,.25,1);
+
+  --bg:#FFFFFF;
+  --surface:#FFFFFF;
+  --surface-2:#F2F2F2;
+  --card:#F7F7F7;
+  --ink:#000000;
+  --ink-2:#666666;
+  --ink-3:#999999;
+  --line:#EBEBEB;
+  --line-2:#D8D8D8;
+  --accent:#000000;
+  --accent-ink:#000000;
+  --accent-soft:#F7F7F7;
+  --ok:#0F8A43;
+  --ok-soft:#FFFFFF;
+  --radius:0px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-cn);
+  font-size:15px;line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+  letter-spacing:.01em;
+}
+b,strong{font-weight:600}
+.page{max-width:1080px;margin:0 auto;padding:40px 20px 88px}
+
+/* ---------- Hero ---------- */
+.hero{padding:0 0 36px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:10px;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:24px;
+  font-family:var(--font-num);
+}
+.eyebrow .cn{
+  font-family:var(--font-cn);font-size:12px;letter-spacing:.08em;
+  color:var(--ink-2);margin-right:10px;
+}
+.eyebrow::before{
+  content:"";width:16px;height:1px;border-radius:0;
+  background:var(--ink);
+}
+h1{
+  font-size:clamp(28px,3.6vw,38px);
+  line-height:1.24;letter-spacing:-.03em;font-weight:600;
+}
+.sub{
+  margin-top:14px;font-size:14px;color:var(--ink-2);
+  letter-spacing:.02em;font-variant-numeric:tabular-nums;font-family:var(--font-num);
+}
+.lede{
+  margin-top:18px;max-width:640px;
+  font-size:15px;color:var(--ink-2);line-height:1.8;
+}
+.metrics{
+  display:flex;flex-wrap:wrap;gap:0;
+  margin-top:32px;border-top:.5px solid var(--line);
+}
+.metrics>div{
+  flex:1 1 0;min-width:110px;
+  padding:16px 20px 0 0;
+  display:flex;flex-direction:column;gap:2px;
+}
+.metrics>div+div{padding-left:20px;border-left:.5px solid var(--line)}
+.metrics b{
+  font-size:28px;font-weight:600;letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums;font-family:var(--font-num);
+}
+.metrics b small{font-size:12px;font-weight:500;color:var(--ink-3);margin-left:2px}
+.metrics span{font-size:12px;color:var(--ink-3);letter-spacing:.02em}
+
+/* ---------- Empty state ---------- */
+.empty{
+  border:.5px dashed var(--line-2);border-radius:0;
+  padding:22px 16px;text-align:center;
+  font-size:13px;color:var(--ink-3);line-height:1.7;
+  background:var(--surface);
+}
+
+/* ---------- Layout ---------- */
+.layout{display:grid;grid-template-columns:168px minmax(0,1fr);gap:64px;align-items:start}
+.toc{position:sticky;top:32px}
+.toc ul{list-style:none;display:flex;flex-direction:column;gap:1px}
+.toc a{
+  display:block;padding:7px 0 7px 12px;
+  font-size:13px;color:var(--ink-3);text-decoration:none;
+  border-left:.5px solid var(--line);
+  border-radius:0;
+  transition:color .2s,border-color .2s;
+}
+.toc a:hover{color:var(--ink)}
+.toc a.active{color:var(--ink);font-weight:600;border-left:2px solid var(--ink)}
+
+/* ---------- Sections ---------- */
+section{scroll-margin-top:80px}
+p.body{color:var(--ink-2);margin-bottom:14px}p.body{color:var(--ink-2);margin-bottom:14px}
+p.body:last-child{margin-bottom:0}
+
+/* feature list */
+.feature{
+  display:grid;grid-template-columns:40px minmax(0,1fr);
+  gap:0 16px;padding:22px 0;border-top:.5px solid var(--line);
+}
+.feature:last-child{border-bottom:.5px solid var(--line)}
+.f-num{
+  font-size:12px;color:var(--ink-3);font-weight:500;
+  font-variant-numeric:tabular-nums;padding-top:3px;letter-spacing:.06em;
+}
+.feature h3{font-size:15px;font-weight:600;margin-bottom:7px;letter-spacing:-.005em}
+.feature p{font-size:14px;color:var(--ink-2);line-height:1.75}
+
+/* press trio */
+.press{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;margin:16px 0 2px;
+}
+.press>div{
+  background:var(--card);border:0;
+  border-radius:0;padding:16px;
+}
+.press b{
+  font-size:22px;font-weight:600;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;font-family:var(--font-num);
+}
+.press .k{font-size:11.5px;color:var(--ink-3);margin-left:5px}
+.press p{font-size:12.5px;color:var(--ink-2);margin-top:3px;line-height:1.55}
+
+/* specs */
+.specs{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 44px;margin-top:4px;
+}
+.specs .row{
+  display:flex;justify-content:space-between;align-items:baseline;
+  gap:18px;padding:11px 0;border-top:.5px solid var(--line);
+}
+.specs dt{font-size:13px;color:var(--ink-3);white-space:nowrap}
+.specs dd{
+  font-size:13.5px;font-weight:500;text-align:right;
+  font-variant-numeric:tabular-nums;letter-spacing:.005em;
+}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-size:13px;padding:6px 12px;border-radius:var(--radius-btn);
+  background:var(--card);border:0;
+  color:var(--ink-2);letter-spacing:.01em;
+}
+.chip.hl{background:var(--ink);color:#fff}
+
+/* steps */
+.steps{counter-reset:s;list-style:none}
+.steps li{
+  counter-increment:s;position:relative;
+  padding:0 0 18px 40px;font-size:14px;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);
+  position:absolute;left:0;top:1px;
+  font-size:12px;font-weight:600;color:var(--ink);
+  font-family:var(--font-num);letter-spacing:.06em;
+}
+.steps li::after{
+  content:"";position:absolute;left:9px;top:20px;bottom:2px;
+  width:.5px;background:var(--line);
+}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child::after{display:none}
+.steps b{color:var(--ink);font-weight:600}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{
+  background:var(--card);border:0;
+  border-radius:0;padding:16px;
+}
+.card h4{font-size:13.5px;font-weight:600;margin-bottom:8px}
+.card ul{list-style:none}
+.card li{
+  font-size:13px;color:var(--ink-2);line-height:1.65;
+  padding-left:11px;position:relative;
+}
+.card li::before{
+  content:"";position:absolute;left:0;top:.62em;
+  width:5px;height:1px;border-radius:0;background:var(--ink-3);
+}
+.card li+li{margin-top:5px}
+
+/* note / warn */
+.note{
+  border-left:2px solid var(--ink);
+  background:var(--card);
+  border-radius:0;
+  padding:14px 18px;font-size:13px;color:var(--ink-2);
+  line-height:1.7;margin-top:18px;
+}
+.note b{font-weight:600;color:var(--ink)}
+.dont{
+  margin-top:20px;border:0;border-radius:0;
+  background:var(--card);overflow:hidden;
+}
+.dont .dont-h{
+  padding:12px 17px;font-size:13px;font-weight:600;
+  border-bottom:.5px solid var(--line);background:var(--color-card-2);
+}
+.dont ul{list-style:none;padding:6px 17px 14px}
+.dont li{
+  font-size:13.5px;color:var(--ink-2);padding:7px 0 7px 20px;
+  position:relative;line-height:1.65;
+}
+.dont li+li{border-top:.5px solid var(--line)}
+.dont li::before{
+  content:"";position:absolute;left:4px;top:15px;
+  width:8px;height:1px;background:var(--ink);border-radius:0;
+}
+
+/* fault codes */
+.codes{list-style:none;border-top:.5px solid var(--line)}
+.codes li{
+  display:grid;grid-template-columns:74px minmax(0,1fr);
+  gap:20px;padding:13px 0;border-bottom:.5px solid var(--line);
+  align-items:baseline;
+}
+.code{
+  font-size:12.5px;font-weight:600;letter-spacing:.04em;
+  color:var(--ink);font-variant-numeric:tabular-nums;
+}
+.codes .desc{font-size:13.5px;color:var(--ink-2);line-height:1.6}
+.codes .act{
+  display:block;font-size:12px;color:var(--ink-3);margin-top:2px;
+}
+.codes li.svc .code{color:var(--ink);font-weight:700}
+.dot{
+  display:inline-block;width:4px;height:4px;border-radius:0;
+  background:var(--ink);margin-left:7px;vertical-align:middle;
+  position:relative;top:-1px;
+}
+
+/* safety list */
+.rules{list-style:none;border-top:.5px solid var(--line)}
+.rules li{
+  display:grid;grid-template-columns:100px minmax(0,1fr);
+  gap:18px;padding:12px 0;border-bottom:.5px solid var(--line);
+  font-size:13.5px;color:var(--ink-2);line-height:1.65;
+}
+.rules .tag{font-size:12.5px;color:var(--ink-3);letter-spacing:.03em;padding-top:1px}
+
+/* footer */
+footer{
+  margin-top:72px;padding-top:24px;border-top:.5px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;
+  font-size:12px;color:var(--ink-3);line-height:1.7;
+}
+footer p{max-width:640px}
+
+/* ---------- table / mini heading ---------- */
+p.h-mini{font-weight:600;color:var(--ink);font-size:14px;margin:26px 0 12px}
+.tbl{width:100%;border-collapse:collapse;margin-top:4px;font-variant-numeric:tabular-nums;font-family:var(--font-num)}
+.tbl thead th{
+  font-size:10px;font-weight:500;color:var(--ink-3);letter-spacing:.15em;
+  text-align:left;padding:0 14px 8px 0;border-bottom:.5px solid var(--line);
+}
+.tbl td{font-size:13px;color:var(--ink-2);padding:10px 14px 10px 0;border-bottom:.5px solid var(--line)}
+.tbl td:first-child{color:var(--ink);font-weight:500}
+.tbl td:not(:first-child),.tbl th:not(:first-child){text-align:right;padding-right:0;padding-left:14px}
+.svc-note{margin-top:14px;font-size:12px;color:var(--ink-3);line-height:1.7}
+.guide{
+  margin-top:18px;background:var(--surface);border:.5px solid var(--line);
+  border-radius:0;padding:20px;text-align:center;
+}
+.guide img{width:100%;height:auto;display:block;border-radius:0}
+.guide img+img{margin-top:14px}
+.guide figcaption{font-size:11.5px;color:var(--ink-3);margin-top:12px;letter-spacing:.03em}
+
+/* ---------- 服务状态条（默认收起明细） ---------- */
+.service-strip{
+  border-top:1px solid var(--ink);
+  border-bottom:.5px solid var(--line);
+  margin-bottom:52px;
+}
+.service-strip>summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  padding:15px 0;font-size:13px;
+}
+.service-strip>summary::-webkit-details-marker{display:none}
+.strip-k{
+  font-size:10px;letter-spacing:.15em;color:var(--ink-3);
+  text-transform:uppercase;font-family:var(--font-num);white-space:nowrap;
+}
+.strip-state{font-weight:600;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.strip-state::before{content:"";width:6px;height:6px;background:var(--ok);display:inline-block}
+.strip-num{
+  font-family:var(--font-num);font-variant-numeric:tabular-nums;
+  color:var(--ink-2);font-size:12.5px;white-space:nowrap;
+}
+.strip-track{height:2px;background:var(--line);width:140px;overflow:hidden;margin-left:auto}
+.strip-track i{display:block;height:100%;width:0;background:var(--ink)}
+.strip-more{
+  margin-left:14px;font-size:12px;color:var(--ink-3);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.strip-more::after{content:"+";font-size:15px;line-height:1;font-family:var(--font-num)}
+.service-strip[open] .strip-more::after{content:"−"}
+.strip-detail{
+  padding:2px 0 22px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;
+}
+.strip-detail .item{border-top:.5px solid var(--line);padding:13px 0 0}
+.strip-detail .k{display:block;font-size:11px;color:var(--ink-3);letter-spacing:.05em;margin-bottom:3px}
+.strip-detail .v{
+  font-size:18px;font-family:var(--font-num);
+  font-variant-numeric:tabular-nums;font-weight:500;
+}
+.strip-detail .full{grid-column:1/-1;border-top:0;padding-top:16px}
+.strip-detail .empty{padding:14px 12px;font-size:12.5px}
+.strip-detail .svc-note{margin-top:12px}
+
+/* ---------- 快速开始 · 米水查询器 ---------- */
+.quick{border-top:1px solid var(--ink);padding:22px 0 0;margin-bottom:40px}
+.quick-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:16px;margin-bottom:18px;flex-wrap:wrap;
+}
+.quick-head h2{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.quick-head .en{
+  font-family:var(--font-num);font-size:10px;letter-spacing:.15em;
+  color:var(--ink-3);text-transform:uppercase;
+}
+.q-group{display:flex;align-items:baseline;gap:20px;padding:10px 0;border-top:.5px solid var(--line)}
+.q-label{
+  width:60px;flex:none;font-size:12px;color:var(--ink-3);letter-spacing:.04em;
+}
+.q-opts{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.q-opt{
+  appearance:none;border:.5px solid var(--line);background:var(--bg);color:var(--ink-2);
+  font-family:inherit;font-size:13px;line-height:1.4;
+  padding:6px 13px;border-radius:var(--radius-btn);cursor:pointer;
+  transition:background .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease);
+}
+.q-opt:hover{border-color:var(--ink-2);color:var(--ink)}
+.q-opt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.q-group[hidden]{display:none}
+.q-result{
+  margin-top:20px;background:var(--card);padding:26px 28px;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;
+}
+.q-result .r-label{
+  font-size:10px;letter-spacing:.15em;color:var(--ink-3);
+  text-transform:uppercase;font-family:var(--font-num);
+}
+.q-result .r-main{
+  font-size:clamp(24px,3.2vw,32px);font-weight:600;
+  letter-spacing:-.025em;line-height:1.3;margin-top:8px;
+}
+.q-result .r-main em{font-style:normal;font-family:var(--font-num)}
+.q-result .r-sub{font-size:12.5px;color:var(--ink-2);margin-top:8px;line-height:1.65}
+.q-result .r-side{text-align:right;white-space:nowrap}
+.q-result .r-side b{
+  display:block;font-size:30px;color:var(--ink);font-weight:600;
+  font-family:var(--font-num);line-height:1.2;margin-top:8px;
+  font-variant-numeric:tabular-nums;
+}
+.q-result .r-side b small{font-size:13px;color:var(--ink-3);font-weight:400;margin-left:2px}
+.q-foot{margin-top:11px;font-size:12px;color:var(--ink-3);line-height:1.7}
+
+/* ---------- 快捷求助 ---------- */
+.help{
+  display:flex;flex-wrap:wrap;align-items:center;gap:7px 10px;
+  margin:0 0 60px;font-size:12.5px;color:var(--ink-3);
+}
+.help a{
+  color:var(--ink-2);text-decoration:none;
+  border-bottom:.5px solid var(--line-2);padding-bottom:1px;
+}
+.help a:hover{color:var(--ink);border-color:var(--ink)}
+.help .sep{color:var(--line-2);font-size:11px}
+
+/* ---------- 章节折叠 ---------- */
+.chapters-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:16px;margin-bottom:10px;
+}
+.chapters-head .t{
+  font-size:10px;letter-spacing:.15em;color:var(--ink-3);
+  text-transform:uppercase;font-family:var(--font-num);
+}
+.link-btn{
+  appearance:none;border:0;background:none;padding:2px 0;cursor:pointer;
+  font-family:inherit;font-size:12px;color:var(--ink-2);
+  border-bottom:.5px solid var(--line-2);
+}
+.link-btn:hover{color:var(--ink);border-color:var(--ink)}
+.chapters{border-top:1px solid var(--ink)}
+.fold{border-bottom:.5px solid var(--line);scroll-margin-top:80px}
+.fold>summary{
+  list-style:none;cursor:pointer;
+  display:grid;grid-template-columns:32px minmax(0,1fr) auto 16px;
+  align-items:center;gap:14px;padding:19px 0;
+}
+.fold>summary::-webkit-details-marker{display:none}
+.fold .f-no{
+  font-size:12px;color:var(--ink-3);font-family:var(--font-num);
+  letter-spacing:.06em;padding:0;
+}
+.fold .f-text{min-width:0}
+.fold .f-title{font-size:17px;font-weight:600;letter-spacing:-.01em;display:block}
+.fold .f-desc{
+  font-size:12.5px;color:var(--ink-3);margin-top:3px;
+  display:block;line-height:1.6;
+}
+.fold .f-meta{
+  font-size:10px;letter-spacing:.12em;color:var(--ink-3);
+  text-transform:uppercase;font-family:var(--font-num);white-space:nowrap;
+}
+.fold .f-icon{position:relative;width:14px;height:14px;justify-self:end}
+.fold .f-icon::before,.fold .f-icon::after{
+  content:"";position:absolute;background:var(--ink);
+  transition:transform .2s var(--ease),opacity .2s var(--ease);
+}
+.fold .f-icon::before{left:0;top:6.5px;width:14px;height:1px}
+.fold .f-icon::after{left:6.5px;top:0;width:1px;height:14px}
+.fold[open] .f-icon::after{transform:rotate(90deg);opacity:0}
+.fold[open]>summary{border-bottom:.5px solid var(--line)}
+.fold>summary:hover .f-title{text-decoration:underline;text-underline-offset:4px}
+.fold-body{padding:26px 0 46px}
+.fold-body>*:first-child{margin-top:0}
+.toc-hint{
+  margin-top:20px;font-size:11.5px;color:var(--ink-3);
+  line-height:1.6;max-width:150px;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:900px){
+  .page{padding:20px 20px 56px}
+  .hero{padding:0 0 30px}
+  .lede{font-size:14.5px}
+  .metrics{margin-top:24px}
+  .metrics>div{flex:1 1 46%;padding:14px 0 0}
+  .metrics>div+div{padding-left:0;border-left:0}
+  .metrics>div:nth-child(even){padding-left:16px;border-left:.5px solid var(--line)}
+  .metrics>div:nth-child(n+3){margin-top:14px;border-top:.5px solid var(--line);padding-top:14px}
+  .metrics>div:nth-child(3){border-left:0}
+
+  .empty{padding:18px 12px;font-size:12.5px}
+
+  .layout{display:block}
+  .toc{
+    position:sticky;top:0;z-index:30;
+    margin:0 -20px 24px;padding:9px 20px;
+    background:#FFFFFF;
+    -webkit-backdrop-filter:none;
+    backdrop-filter:none;
+    border-bottom:.5px solid var(--line);
+    overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .toc::-webkit-scrollbar{display:none}
+  .toc ul{flex-direction:row;gap:7px;white-space:nowrap}
+  .toc a{
+    padding:6px 12px;border:0;
+    border-radius:var(--radius-btn);background:var(--card);font-size:12.5px;
+  }
+  .toc a.active{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:500}
+
+  .feature{grid-template-columns:30px minmax(0,1fr);gap:0 10px;padding:18px 0}  .feature{grid-template-columns:30px minmax(0,1fr);gap:0 10px;padding:18px 0}
+  .press{grid-template-columns:1fr;gap:8px}
+  .press>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;padding:12px 14px}
+  .press p{width:100%;margin-top:2px}
+
+  .specs{grid-template-columns:1fr;gap:0}
+  .specs .row{padding:10px 0}
+  .tbl td,.tbl thead th{font-size:12px;padding-top:9px;padding-bottom:9px}
+
+  .cards{grid-template-columns:1fr}
+  .codes li{grid-template-columns:64px minmax(0,1fr);gap:14px;padding:12px 0}
+  .rules li{grid-template-columns:1fr;gap:1px;padding:11px 0}
+  .rules .tag{font-weight:600;color:var(--ink-2);font-size:12.5px}
+  .steps li{padding-left:34px;padding-bottom:16px}
+
+  footer{margin-top:56px;flex-direction:column;gap:8px}
+
+  .service-strip{margin-bottom:40px}
+  .service-strip>summary{gap:10px;padding:13px 0}
+  .strip-track{width:60px}
+  .strip-more{margin-left:auto}
+  .strip-detail{grid-template-columns:1fr 1fr;gap:0 18px}
+  .strip-detail .item:nth-child(3){grid-column:1/-1}
+
+  .quick{margin-bottom:32px}
+  .q-group{align-items:stretch;flex-direction:column;gap:9px;padding:12px 0}
+  .q-label{width:auto}
+  .q-opts{width:100%;min-width:0}
+  .q-result{padding:22px 20px;gap:0;flex-direction:column;align-items:stretch}
+  .q-result .r-main{font-size:25px}
+  .q-result .r-side{
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    text-align:left;white-space:normal;
+    border-top:.5px solid var(--line);margin-top:18px;padding-top:14px;
+  }
+  .q-result .r-side b{font-size:20px;margin-top:0}
+  .q-result .r-side #qRiceNote{margin-top:0 !important}
+  .help{margin-bottom:44px}
+
+  .fold>summary{grid-template-columns:26px minmax(0,1fr) 14px;gap:10px;padding:17px 0}
+  .fold .f-meta{display:none}
+  .fold .f-title{font-size:16px}
+  .fold .f-desc{font-size:12px}
+  .fold-body{padding:22px 0 34px}
+  .toc-hint{display:none}
+}
+
+/* 数字统一 DIN / Neutra；黑色直角主按钮 */
+.f-num,.code,.press .k{font-family:var(--font-num)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--ink);color:#fff;text-decoration:none;
+  font-size:13px;padding:11px 18px;border-radius:var(--radius-btn);
+  letter-spacing:.02em;white-space:nowrap;
+  transition:opacity .2s var(--ease);
+}
+.btn:hover{opacity:.82}
+
+/* 克制的入场：整段淡入 + 8px 上移，不逐个 stagger */
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .hero,.service-strip{animation:rise .35s var(--ease) both}
+}
+
+@media print{
+  .toc{display:none}
+  .layout{display:block}
+  body{background:#fff;font-size:10.5pt}
+  .page{max-width:none;padding:0}
+  section+section{margin-top:26px}
+  .card,.dont,.press>div{break-inside:avoid}
+  .toc a{color:#000}
+  .fold,.service-strip{break-inside:avoid}
+  .fold .f-icon,.strip-more{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <details class="service-strip" id="service">
+    <summary>
+      <span class="strip-k">本机服务信息 / Service</span>
+      <span class="strip-state">保修期内</span>
+      <span class="strip-num">已服务 <span id="days">—</span> 天 · 剩余 <span id="left">—</span> 天</span>
+      <span class="strip-track"><i id="bar" style="width:0%"></i></span>
+      <span class="strip-more">明细</span>
+    </summary>
+    <div class="strip-detail">
+      <div class="item"><span class="k">购买日期</span><span class="v">2026-02-02</span></div>
+      <div class="item"><span class="k">保修到期</span><span class="v">2029-02-02</span></div>
+      <div class="item"><span class="k">维修记录</span><span class="v">0 条</span></div>
+      <div class="item full">
+        <div class="empty">暂无维修记录 · 本机自购机以来未产生任何维修工单</div>
+        <p class="svc-note">整机保修 3 年 · 内胆 1 年 · 随机附件（蒸笼 / 量杯 / 饭勺 / 汤勺）15 天，以小米三包政策为准。</p>
+      </div>
+    </div>
+  </details>
+
+  <header class="hero">
+    <div class="eyebrow"><span class="cn">米家 · 使用说明书</span>MIJIA USER MANUAL</div>
+    <h1>米家智能变压 IH 电饭煲</h1>
+    <p class="sub">4L · 白色 · 型号 MFB17BM-2</p>
+    <p class="lede">三段变压 · 3 面立体 IH · 熔钛无氟内胆。压力决定沸点，沸点决定米粒的糊化程度。</p>
+
+    <div class="metrics">
+      <div><b>4<small>L</small></b><span>额定容积 · 4–5 人</span></div>
+      <div><b>1390<small>W</small></b><span>额定功率 · 1 级能效</span></div>
+      <div><b>14<small>min</small></b><span>快煮模式米饭</span></div>
+      <div><b>100<small>kPa</small></b><span>额定工作压力</span></div>
+    </div>
+  </header>
+
+  <section class="quick" aria-label="快速开始">
+    <div class="quick-head">
+      <h2>今天煮什么</h2>
+      <span class="en">Quick Start · Water Ratio</span>
+    </div>
+    <div class="q-group">
+      <span class="q-label">功能</span>
+      <div class="q-opts" id="qFunc" role="group" aria-label="选择功能"></div>
+    </div>
+    <div class="q-group" id="qRiceRow">
+      <span class="q-label">米种</span>
+      <div class="q-opts" id="qRice" role="group" aria-label="选择米种"></div>
+    </div>
+    <div class="q-group">
+      <span class="q-label">用量</span>
+      <div class="q-opts" id="qCup" role="group" aria-label="选择米量"></div>
+    </div>
+
+    <div class="q-result" aria-live="polite">
+      <div class="r-left">
+        <div class="r-label">Water Level / 加水量</div>
+        <div class="r-main" id="qMain">—</div>
+        <div class="r-sub" id="qSub">—</div>
+      </div>
+      <div class="r-side">
+        <div class="r-label">Rice / 用米</div>
+        <b id="qRiceVal">—</b>
+        <div class="r-label" id="qRiceNote" style="margin-top:6px">—</div>
+      </div>
+    </div>
+    <p class="q-foot">量杯 1 杯 ≈ 155g（东北米）/ 150g（丝苗米）。加水不得超过内胆最高刻度；5 杯以上直接以水位线为准。<button type="button" class="link-btn" data-open="s2" style="margin-left:10px">查看完整米水比例表 →</button></p>
+  </section>
+
+  <div class="help">
+    <span>遇到问题</span>
+    <a href="#s6" data-open="s6">屏幕显示 E 代码</a><span class="sep" aria-hidden="true">/</span>
+    <a href="#s6" data-open="s6">面板锁死、开不了盖</a><span class="sep" aria-hidden="true">/</span>
+    <a href="#s5" data-open="s5">拆洗盖板组件</a><span class="sep" aria-hidden="true">/</span>
+    <a href="#s4" data-open="s4">第一次怎么用</a>
+  </div>
+
+  <div class="layout">
+
+    <nav class="toc" aria-label="目录">
+      <ul>
+        <li><a href="#s1">产品概览</a></li>
+        <li><a href="#s2">控制面板与功能</a></li>
+        <li><a href="#s3">详细说明</a></li>
+        <li><a href="#s4">使用指南</a></li>
+        <li><a href="#s5">保养与清洁</a></li>
+        <li><a href="#s6">故障排查</a></li>
+        <li><a href="#s7">安全须知</a></li>
+        <li><a href="#s8">保修与服务</a></li>
+      </ul>
+      <p class="toc-hint">章节按需展开，不必通读全部内容。</p>
+    </nav>
+
+    <main>
+      <div class="chapters-head">
+        <span class="t">完整说明书 · 按需展开</span>
+        <button type="button" class="link-btn" id="toggleAll">全部展开</button>
+      </div>
+      <div class="chapters">
+
+      <!-- 01 -->
+      <details class="fold" id="s1">
+        <summary>
+          <span class="f-no">01</span>
+          <span class="f-text"><span class="f-title">产品概览</span><span class="f-desc">三段变压 IH、熔钛无氟内胆、4L / 4–5 人与基本参数</span></span>
+          <span class="f-meta">Specs</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="body">这是一台以「压力」为核心的电饭煲。底部 IH 线圈让内胆自身发热，顶部加热盘与侧面发热组件补足上下温差；三段可变压力（常压 / 微压 / 高压）去匹配不同米种——白米走微压、杂粮走高压、煲仔饭走常压。额定工作压力 100kPa。</p>
+          <p class="body">内胆为熔钛复合材质，表面是无氟的聚甲基硅氧烷涂层，不含 PTFE。4L 额定容积覆盖 4–5 人日常用餐，一台机器同时承担煮饭、煮粥、煲汤、压力蒸与云食谱。</p>
+
+          <p class="h-mini">基本参数</p>
+          <dl class="specs">
+            <div class="row"><dt>产品型号</dt><dd>MFB17BM-2（同系列 MFB17BM）</dd></div>
+            <div class="row"><dt>颜色</dt><dd>白色</dd></div>
+            <div class="row"><dt>额定容积</dt><dd>4L · 4–5 人</dd></div>
+            <div class="row"><dt>加热方式</dt><dd>IH 加热</dd></div>
+            <div class="row"><dt>额定功率</dt><dd>1390W</dd></div>
+            <div class="row"><dt>额定电压 / 频率</dt><dd>220V~ 50Hz</dd></div>
+            <div class="row"><dt>额定工作压力</dt><dd>100kPa</dd></div>
+            <div class="row"><dt>能效等级</dt><dd>1 级</dd></div>
+            <div class="row"><dt>内胆材质</dt><dd>熔钛复合 · 无氟涂层</dd></div>
+            <div class="row"><dt>蒸笼材质</dt><dd>不锈钢 06Cr19Ni10（304）</dd></div>
+            <div class="row"><dt>产品尺寸</dt><dd>340 × 278 × 235 mm</dd></div>
+            <div class="row"><dt>整机重量</dt><dd>约 8.6 kg</dd></div>
+            <div class="row"><dt>电源线长</dt><dd>1.2 m（连体）</dd></div>
+            <div class="row"><dt>无线连接</dt><dd>Wi-Fi IEEE 802.11b/g/n · 2.4GHz</dd></div>
+            <div class="row"><dt>执行标准</dt><dd>GB 4706.1 / .14 / .19</dd></div>
+            <div class="row"><dt>无线电模块</dt><dd>CMIIT ID 2022DP11711</dd></div>
+          </dl>
+
+          <p class="h-mini">随机附件</p>
+          <div class="chips">
+            <span class="chip">饭勺 ×1</span>
+            <span class="chip">汤勺 ×1</span>
+            <span class="chip">蒸笼 ×1</span>
+            <span class="chip">量杯 ×1</span>
+            <span class="chip">连体电源线 1.2m</span>
+            <span class="chip">说明书 ×1</span>
+          </div>
+        </div>
+      </details>
+
+      <!-- 02 -->
+      <details class="fold" id="s2">
+        <summary>
+          <span class="f-no">02</span>
+          <span class="f-text"><span class="f-title">控制面板与功能</span><span class="f-desc">8 个一级功能、按键操作、三组水位线与米水比例表</span></span>
+          <span class="f-meta">Panel</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="body">开机状态下，轻触「&lt;」「&gt;」在功能间切换，轻触「确认」选定；长按「取消」退出当前程序。烹饪、预约、保温过程中除「取消」键外均锁定，需先取消才能改设置。</p>
+
+          <div class="cards" style="margin-top:18px">
+            <div class="card">
+              <h4>选择与确认</h4>
+              <ul>
+                <li>「&lt;」「&gt;」切换一级 / 二级功能</li>
+                <li>「确认」选定功能并开始烹饪</li>
+                <li>显示屏显示功能、时间与状态图标</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>预约与解锁</h4>
+              <ul>
+                <li>「预约」进入预约设置</li>
+                <li>「解锁」长按可在排汽后开盖</li>
+                <li>上锁过程约 15 秒，保温不上锁</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>取消</h4>
+              <ul>
+                <li>轻触返回上一级功能</li>
+                <li>长按取消当前烹饪</li>
+                <li>显示「烹饪已取消」即停止</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="h-mini">一级功能 · 共 8 项</p>
+          <div class="chips">
+            <span class="chip hl">米饭</span>
+            <span class="chip hl">杂粮饭</span>
+            <span class="chip hl">煮粥</span>
+            <span class="chip hl">煲汤</span>
+            <span class="chip">压力蒸</span>
+            <span class="chip">保温</span>
+            <span class="chip">云食谱</span>
+            <span class="chip">设置</span>
+          </div>
+
+          <p class="h-mini">二级功能</p>
+          <div class="cards">
+            <div class="card">
+              <h4>米饭</h4>
+              <ul>
+                <li>精华饭</li>
+                <li>香糯饭</li>
+                <li>快煮饭</li>
+                <li>糙米饭</li>
+                <li>自定义口感</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>煮粥 / 煲汤</h4>
+              <ul>
+                <li>煮粥：快煮粥、香浓粥、杂粮粥</li>
+                <li>煲汤：美味汤、香浓汤、快煮汤</li>
+                <li>设置：重置 Wi-Fi、恢复出厂设置</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>云食谱 · 10 项</h4>
+              <ul>
+                <li>再加热、自清洁、无水焗</li>
+                <li>宝宝菜饭、蛋糕、美龄粥</li>
+                <li>老母鸡汤、煲仔饭</li>
+                <li>红烧肉、土豆炖牛肉</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="h-mini">水位线说明</p>
+          <ul class="rules">
+            <li><span class="tag">精华饭线</span><span>粘度低或中等的米饭，也适用于白米与杂粮混搭（白米约 50%）。适用精华饭、煲仔饭、宝宝菜饭、自定义口感（低 / 中）。</span></li>
+            <li><span class="tag">香糯饭线</span><span>粘度高的米饭。适用香糯饭、快煮饭、自定义口感（高）。</span></li>
+            <li><span class="tag">糙米饭线</span><span>糙米饭，或纯杂粮饭（无白米、白米占比极少）。</span></li>
+          </ul>
+
+          <p class="h-mini">米水比例</p>
+          <table class="tbl">
+            <thead>
+              <tr><th>功能</th><th>量杯</th><th>米重</th><th>水位刻度</th><th>水重</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>精华饭 · 东北米</td><td>1 杯</td><td>155g</td><td>刻度 1</td><td>240g</td></tr>
+              <tr><td></td><td>2 杯</td><td>310g</td><td>刻度 2</td><td>430g</td></tr>
+              <tr><td></td><td>3 杯</td><td>465g</td><td>刻度 3</td><td>610g</td></tr>
+              <tr><td></td><td>4 杯</td><td>620g</td><td>刻度 4</td><td>790g</td></tr>
+              <tr><td>精华饭 · 丝苗米</td><td>1 杯</td><td>150g</td><td>刻度 1</td><td>270g</td></tr>
+              <tr><td></td><td>2 杯</td><td>300g</td><td>刻度 2</td><td>470g</td></tr>
+              <tr><td></td><td>3 杯</td><td>450g</td><td>刻度 3</td><td>660g</td></tr>
+              <tr><td></td><td>4 杯</td><td>600g</td><td>刻度 4</td><td>870g</td></tr>
+              <tr><td>稀粥</td><td>½ 杯</td><td>75g</td><td>刻度 ½</td><td>1100g</td></tr>
+              <tr><td></td><td>1 杯</td><td>150g</td><td>刻度 1</td><td>1670g</td></tr>
+              <tr><td>稠粥</td><td>½ 杯</td><td>75g</td><td>刻度 ½</td><td>620g</td></tr>
+              <tr><td></td><td>1 杯</td><td>150g</td><td>刻度 1</td><td>1080g</td></tr>
+              <tr><td></td><td>1½ 杯</td><td>225g</td><td>刻度 1½</td><td>1630g</td></tr>
+            </tbody>
+          </table>
+          <div class="note">
+            <b>煮到 5 杯以上</b>：请直接以内胆水位线为准，加水不得超过最高刻度。其他功能（香糯饭、糙米饭、杂粮饭等）同样按对应水位线取水，不必换算重量。
+          </div>
+        </div>
+      </details>
+
+      <!-- 03 -->
+      <details class="fold" id="s3">
+        <summary>
+          <span class="f-no">03</span>
+          <span class="f-text"><span class="f-title">详细说明</span><span class="f-desc">变压、立体加热、内胆与智能互联的设计原理</span></span>
+          <span class="f-meta">Features</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <div class="feature">
+            <div class="f-num">01</div>
+            <div>
+              <h3>三段变压</h3>
+              <p>同一口锅，三档腔内压力。压力决定水的沸点，沸点决定米粒的糊化程度——这是这台机器与普通 IH 电饭煲最本质的差别。额定工作压力 100kPa。</p>
+              <div class="press">
+                <div><b>常压</b><span class="k">1 段</span><p>煲仔饭、蛋糕 · 水分快速收干，锅巴焦脆</p></div>
+                <div><b>微压</b><span class="k">2 段</span><p>白米 · 糊化充分，米粒 Q 弹</p></div>
+                <div><b>高压</b><span class="k">3 段</span><p>杂粮、糙米 · 免浸泡，芯软透香</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="f-num">02</div>
+            <div>
+              <h3>3 面立体 IH 加热</h3>
+              <p>底部 IH 线圈盘产生交变磁场，直接让内胆自身发热；上盖加热盘与侧面发热组件补足顶部、侧壁的热量。三个方向同时供热，减少上下温差，避免「上层夹生、锅底结块」。</p>
+              <p>快煮模式下 14 分钟出饭。因采用电磁感应加热，加压、泄压与烹饪中会有轻微声响，保温阶段为间歇加热，均属正常现象。</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="f-num">03</div>
+            <div>
+              <h3>熔钛复合内胆 · 无氟涂层</h3>
+              <p>内胆为熔钛复合材料，表面涂层是聚甲基硅氧烷，不含 PTFE 等含氟物质。涂层工作温度不得超过 250℃，<b>请勿干烧</b>，也不要用钢丝球、百洁布等硬质物品擦洗。</p>
+              <p>复合胆本身有蓄热能力：加热结束后余温仍在工作，米粒有一个自然的「焖」的过程。</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="f-num">04</div>
+            <div>
+              <h3>智能互联</h3>
+              <p>机身配显示屏与六个触控键（&lt;、&gt;、确认、取消、预约、解锁），功能、口感与预约都可直接完成。首次通电自动进入 Wi-Fi 等待连接状态，接入米家 App 后可远程启动、预约、调用云食谱，也支持小爱语音控制。</p>
+              <p>Wi-Fi 图标：慢闪为等待连网，快闪为连接中或已断开，常亮为连网成功；等待 3 分钟仍未成功则熄灭，需在「设置」中重置 Wi-Fi 后重新连接。</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 04 -->
+      <details class="fold" id="s4">
+        <summary>
+          <span class="f-no">04</span>
+          <span class="f-text"><span class="f-title">使用指南</span><span class="f-desc">首次使用、日常煮饭、中途加料与压力蒸</span></span>
+          <span class="f-meta">How To</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="h-mini">首次使用</p>
+          <ol class="steps">
+            <li><b>清洁内胆与盖板。</b>先用洗洁精和清水彻底洗净内胆、盖板组件，擦干。</li>
+            <li><b>装回可拆部件。</b>蒸汽盖、盖板组件、防溢板（含密封圈）与旋扣必须全部安装到位，否则面盖无法合上，机器也不会启动。</li>
+            <li><b>自清洁去味。</b>内胆加水，运行「自清洁」功能煮清水 2–3 次，可有效减少出厂残留气味。</li>
+            <li><b>擦干再煮饭。</b>内胆外底与锅槽接触面必须干燥、无异物，否则影响测温与加热。</li>
+          </ol>
+
+          <p class="h-mini">日常煮饭</p>
+          <ol class="steps">
+            <li><b>量米。</b>使用随附量杯，一杯约 155g（东北米）或 150g（丝苗米）。</li>
+            <li><b>淘洗后按水位线加水。</b>内胆有三组水位线：精华饭线、香糯饭线、糙米饭线，煮粥另有稀粥 / 稠粥刻度。<b>加水不得超过最高刻度。</b></li>
+            <li><b>选择功能与口感。</b>日常白米选「精华饭」或「香糯饭」；赶时间选「快煮饭」；需要自己调软硬用「自定义口感」。</li>
+            <li><b>合盖启动。</b>轻触「确认」开始烹饪。开始后约 15 秒内完成上锁，开盖按钮被锁定，属安全设计。</li>
+            <li><b>结束后翻松。</b>排汽完成、解锁后开盖，用饭勺把米饭整体翻松一次，散掉多余蒸汽。</li>
+          </ol>
+
+          <div class="note">
+            <b>中途加料</b>：仅适用于支持加料的功能（如土豆炖牛肉）。屏幕提示加料时长按「解锁」键，排汽解锁后开盖加料，加完轻触「确认」继续。解锁后 5 分钟无操作会每分钟提示一次，10 分钟无操作则自动取消烹饪。
+          </div>
+
+          <div class="note">
+            <b>压力蒸注意</b>：蒸笼须平稳放置在内胆上，不要倾斜；放入的食材高度不得超过最高限位，过高会导致锁盖异常。烹饪中请勿开盖、移动或覆盖面盖。
+          </div>
+        </div>
+      </details>
+
+      <!-- 05 -->
+      <details class="fold" id="s5">
+        <summary>
+          <span class="f-no">05</span>
+          <span class="f-text"><span class="f-title">保养与清洁</span><span class="f-desc">盖板组件拆装官方图解、清洁周期与禁忌</span></span>
+          <span class="f-meta">Cleaning</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="body">米饭残留的米汤与冷凝水是异味与细菌的源头。每次使用后按顺序清理四处：盖板组件、防溢板（含密封圈）、蒸汽盖、内胆。整套动作约两分钟。</p>
+
+          <p class="h-mini">拆卸盖板组件</p>
+          <ol class="steps">
+            <li><b>取下旋扣。</b>内盖处于解锁状态时，逆时针旋转 90° 取下旋扣。</li>
+            <li><b>拉出盖板组件。</b>捏住盖板拉手向外拉，连同防溢板一起拆下。</li>
+            <li><b>拆下防溢板。</b>向外将防溢板从盖板组件上取下。</li>
+            <li><b>取下密封圈。</b>拆下防溢板中间与外圈的两个密封圈，分别清洗。</li>
+          </ol>
+
+          <figure class="guide">
+            <img src="assets/guide-disassemble.png" alt="拆卸盖板组件四步图解：逆时针旋转 90° 取下旋扣、捏住盖板拉手向外拉、向外拆下防溢板、拆下防溢板中间和外圈的密封圈">
+            <figcaption>拆卸盖板组件 · 图解源自官方快速使用指南</figcaption>
+          </figure>
+
+          <p class="h-mini">安装盖板组件</p>
+          <ol class="steps">
+            <li><b>装回密封圈。</b>把中间圈与外圈正确装回防溢板，不可扭曲。</li>
+            <li><b>装回防溢板。</b>有字的一面朝外，扣回盖板组件。</li>
+            <li><b>对准推到底。</b>盖板拉手对准温度传感器，向内安装推到底。</li>
+            <li><b>锁紧旋扣。</b>旋扣对准盖板拉手推到底，再顺时针旋转 90° 至锁紧。</li>
+          </ol>
+
+          <figure class="guide">
+            <img src="assets/guide-install-1.png" alt="安装盖板组件图解（一）：正确装回防溢板的两个密封圈、有字一面朝外装回盖板组件">
+            <img src="assets/guide-install-2.png" alt="安装盖板组件图解（二）：盖板拉手对准温度传感器推到底，旋扣推到底后顺时针旋转 90° 锁紧">
+            <figcaption>安装盖板组件 · 需推到底再锁紧旋扣 · 图解源自官方快速使用指南</figcaption>
+          </figure>
+
+          <div class="note">
+            <b>安全提醒</b>：拆下盖板组件与防溢板后，严禁闭合面盖，否则可能因重心不稳倾倒。<b>每次烹饪后</b>都要清洗盖板组件与防溢板；并定期检查弹簧阀、球阀是否通畅，可用清水冲洗。
+          </div>
+
+          <p class="h-mini">清洁周期</p>
+          <div class="cards">
+            <div class="card">
+              <h4>每次使用后</h4>
+              <ul>
+                <li>内胆温水浸泡 5–10 分钟，软布擦洗后擦干</li>
+                <li>盖板组件、防溢板与密封圈流水冲洗、晾干</li>
+                <li>蒸汽盖拆下冲洗，擦净上盖内侧冷凝水</li>
+                <li>煲体接水槽有积水时用软布擦干</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>每周</h4>
+              <ul>
+                <li>检查蒸汽口、弹簧阀、球阀有无堵塞</li>
+                <li>擦拭内盖密封圈与内胆外底</li>
+                <li>擦净锅槽与温度传感器表面</li>
+                <li>检查硅胶件是否发硬、变形、破损</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>长期停用</h4>
+              <ul>
+                <li>彻底清洁并完全晾干各部件</li>
+                <li>拔下电源插头，收好电源线</li>
+                <li>面盖虚掩不锁死，保持通风</li>
+                <li>置于干燥处，避免重物压覆</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dont">
+            <div class="dont-h">这些做法会损伤机器</div>
+            <ul>
+              <li>用钢丝球、百洁布或硬毛刷擦洗内胆与机身</li>
+              <li>整机冲水、浸水，或用水直接冲洗内腔与锅槽</li>
+              <li>把内胆放到燃气灶、电磁炉等其他热源上加热</li>
+              <li>使用非原装内胆，或内胆变形后继续使用</li>
+              <li>把任何配件放入洗碗机（PP 件易变形、涂层与不锈钢易受损）</li>
+              <li>堵塞排气孔，或在排气孔、缝隙间插入物件，或用布覆盖面盖</li>
+              <li>让硅胶件接触乙醇含量大于 50% 的酒精溶液</li>
+              <li>通电状态下拆装盖板组件、防溢板等部件</li>
+              <li>拆洗内胆、蒸汽盖、盖板组件、防溢板、旋扣以外的部件</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+
+      <!-- 06 -->
+      <details class="fold" id="s6">
+        <summary>
+          <span class="f-no">06</span>
+          <span class="f-text"><span class="f-title">故障排查</span><span class="f-desc">11 个异常代码、应急开盖与常见现象</span></span>
+          <span class="f-meta">Troubles</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="body">屏幕出现异常代码时，先<b>拔掉电源重新上电</b>再试一次。带实心方块标记的属硬件异常，重新上电后仍不恢复需联系售后，不建议自行拆机。</p>
+
+          <ul class="codes" style="margin-top:18px">
+            <li><span class="code">请放入内胆</span><span class="desc">未检测到内胆 / 内胆未到位<span class="act">放入内胆后轻触「确认」开始烹饪</span></span></li>
+            <li><span class="code">E03</span><span class="desc">高压保护 · 电压异常<span class="act">电压稳定后自动恢复</span></span></li>
+            <li><span class="code">E04</span><span class="desc">低压保护 · 电压异常<span class="act">电压稳定后自动恢复</span></span></li>
+            <li><span class="code">E07</span><span class="desc">IGBT 高温保护<span class="act">清理底部出风口 · 仍不恢复请联系售后</span></span></li>
+            <li class="svc"><span class="code">E08</span><span class="desc">IGBT 温度传感器损坏<i class="dot"></i><span class="act">拔电重新上电 · 仍不恢复需售后</span></span></li>
+            <li class="svc"><span class="code">E09</span><span class="desc">顶部温度传感器损坏<i class="dot"></i><span class="act">拔电重新上电 · 仍不恢复需售后</span></span></li>
+            <li class="svc"><span class="code">E10</span><span class="desc">底部温度传感器损坏<i class="dot"></i><span class="act">拔电重新上电 · 仍不恢复需售后</span></span></li>
+            <li class="svc"><span class="code">E11</span><span class="desc">通讯异常<i class="dot"></i><span class="act">显示板与电源板通讯故障 · 需售后</span></span></li>
+            <li class="svc"><span class="code">E12</span><span class="desc">电路故障<i class="dot"></i><span class="act">线圈或电源回路故障 · 需售后</span></span></li>
+            <li><span class="code">E13</span><span class="desc">上锁 / 解锁异常<span class="act">长按「取消」重试 · 自动解锁约 30 秒</span></span></li>
+          </ul>
+
+          <p class="h-mini">面板锁死、开不了盖</p>
+          <ol class="steps">
+            <li><b>断电冷却。</b>拔掉电源，确认烹饪已停止并冷却约 1 小时，蒸汽盖无蒸汽喷出。</li>
+            <li><b>取下蒸汽盖。</b>按下开盖按钮前先拆下蒸汽盖。</li>
+            <li><b>拉起硅胶塞。</b>露出内部锁扣结构。</li>
+            <li><b>推锁扣。</b>用工具把锁扣推至最左端，再按开盖按钮开盖。</li>
+          </ol>
+
+          <p class="h-mini">常见现象 · 多为正常</p>
+          <ul class="rules">
+            <li><span class="tag">「哒」声</span><span>加压与泄压时电磁阀动作的声音，泄压时可能伴随排气声。</span></li>
+            <li><span class="tag">「呲呲」声</span><span>锅内有压力时的排汽声，属正常。</span></li>
+            <li><span class="tag">「吱吱」声</span><span>烹饪中 IH 线圈磁场切割内胆产生，与电磁炉同理。</span></li>
+            <li><span class="tag">风扇声</span><span>为保护核心器件，IH 模块需持续散热，属设计行为。</span></li>
+            <li><span class="tag">合盖费力</span><span>锅温高时蒸汽已形成压力，需更大力量合盖，注意防烫。</span></li>
+            <li><span class="tag">按键无反应</span><span>烹饪、预约、保温中除「取消」键外均锁定。</span></li>
+            <li><span class="tag">面盖合不上</span><span>检查盖板组件、防溢板、旋扣是否安装到位。</span></li>
+            <li><span class="tag">煮饭夹生</span><span>检查米水比与水位线、米是否存放超过 6 个月、内胆外底与锅槽是否变形或脏污。</span></li>
+            <li><span class="tag">煮饭漏气</span><span>多为面盖硅胶密封件老化、变形或破损，检查后更换。</span></li>
+            <li><span class="tag">Wi-Fi 连不上</span><span>升级米家 App、靠近路由器、重置 Wi-Fi 后重试。</span></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 07 -->
+      <details class="fold" id="s7">
+        <summary>
+          <span class="f-no">07</span>
+          <span class="f-text"><span class="f-title">安全须知</span><span class="f-desc">防烫、用电、排气通畅与使用限制</span></span>
+          <span class="f-meta">Safety</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <ul class="rules">
+            <li><span class="tag">使用环境</span><span>正常工作海拔 0–2000m。机身距墙面、家具、热源至少 30cm，放入橱柜使用时须保持通风。</span></li>
+            <li><span class="tag">放置要求</span><span>平稳、干燥处。远离热源与明火，远离易受电磁干扰的设备。</span></li>
+            <li><span class="tag">防烫</span><span>使用中及刚结束时内胆、面盖、蒸汽口温度极高。泄压时请勿将手或面部靠近出汽口，婴幼儿须远离。</span></li>
+            <li><span class="tag">开盖时机</span><span>烹饪结束后须等泄压完成方可开盖；需中途开盖时，长按「解锁」键排汽后再开。</span></li>
+            <li><span class="tag">排气通畅</span><span>严禁用布或其他物品覆盖面盖，勿在排气孔或缝隙插入物件，勿烹饪紫菜、海带等易堵排汽孔的食物。</span></li>
+            <li><span class="tag">用电安全</span><span>仅可使用交流 220V 电源；插头须可靠接地，拔插时手持插头。电源线切勿过度拧捏、弯曲、扭转；线材破损须由专业人员更换。</span></li>
+            <li><span class="tag">禁止外接</span><span>禁止通过外接定时器或遥控系统操作本产品。</span></li>
+            <li><span class="tag">异常处理</span><span>出现异常发热、冒烟、焦味、裂开、异响或漏电时，立即断电停用并联系售后。</span></li>
+            <li><span class="tag">禁止拆机</span><span>除内胆、蒸汽盖、盖板组件、防溢板、旋扣外，底壳与内部模组含高压部件，只能由官方售后拆修。</span></li>
+            <li><span class="tag">使用限制</span><span>儿童及体力、感知、智力缺乏或经验不足的人员，须在监护或指导下使用；请勿让儿童单独操作。</span></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 08 -->
+      <details class="fold" id="s8">
+        <summary>
+          <span class="f-no">08</span>
+          <span class="f-text"><span class="f-title">保修与服务</span><span class="f-desc">整机 3 年、内胆 1 年、三包政策与售后渠道</span></span>
+          <span class="f-meta">Warranty</span>
+          <span class="f-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+  <p class="body">售后严格依据《消费者权益保护法》《产品质量法》实行三包服务，期限自签收次日起算。</p>
+
+          <dl class="specs">
+            <div class="row"><dt>7 日内</dt><dd>性能故障可免费退货或换货</dd></div>
+            <div class="row"><dt>8–15 日</dt><dd>性能故障可免费换货或维修</dd></div>
+            <div class="row"><dt>36 个月内</dt><dd>性能故障可免费维修</dd></div>
+            <div class="row"><dt>整机保修</dt><dd>3 年</dd></div>
+            <div class="row"><dt>内胆保修</dt><dd>1 年</dd></div>
+            <div class="row"><dt>随机附件</dt><dd>蒸笼 / 量杯 / 饭勺 / 汤勺 15 天</dd></div>
+          </dl>
+
+          <div class="dont" style="margin-top:22px">
+            <div class="dont-h">不在保修范围内</div>
+            <ul>
+              <li>未经授权的维修、误用、碰撞、疏忽、滥用、进液、事故或私自改动</li>
+              <li>使用非本产品配件，或撕毁、涂改标签与防伪标记</li>
+              <li>已超过三包有效期，或因不可抗力造成的损坏</li>
+              <li>不属于产品性能故障表所列情形的人为损坏</li>
+            </ul>
+          </div>
+
+          <div class="note">
+            <b>售后渠道</b>：小米服务电话 950816 · www.mi.com/service。建议自签收之日起保留包装箱至少 30 天。本产品仅在中国大陆地区销售与提供售后。
+          </div>
+        </div>
+      </details>
+
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p>本页面依据小米官方《米家智能变压IH电饭煲 4L 使用说明书》（版本 V1.3）整理，作为日常使用与保养参考；具体操作以随机附带的说明书及小米官方售后政策为准。</p>
+    <p>米家智能变压 IH 电饭煲 4L · MFB17BM-2 · 白色</p>
+    <a class="btn" href="https://home.mi.com/views/introduction.html?model=xiaomi.cooker.cmp1&amp;region=cn" target="_blank" rel="noopener">查看官方说明书 ↗</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // ---------- 保修进度 ----------
+  var buy = new Date(2026, 1, 2);            // 2026-02-02
+  var end = new Date(buy.getTime());
+  end.setFullYear(end.getFullYear() + 3);   // 整机保修 36 个月
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var DAY = 86400000;
+  var used = Math.floor((today - buy) / DAY);
+  var total = Math.round((end - buy) / DAY);
+  var left = Math.ceil((end - today) / DAY);
+  var pct = Math.min(100, Math.max(0, used / total * 100));
+
+  function put(id, txt) { var el = document.getElementById(id); if (el) el.textContent = txt; }
+  put('days', Math.max(0, used).toLocaleString('en-US'));
+  put('left', left > 0 ? left.toLocaleString('en-US') : '0');
+  var bar = document.getElementById('bar');
+  if (bar) bar.style.width = pct.toFixed(1) + '%';
+
+  // ---------- 快速开始：米水查询器 ----------
+  // 数据来源：官方说明书 V1.3「米水比例」及「水位线说明」
+  var RECIPES = {
+    '精华饭': {
+      line: '精华饭线', rice: true, cups: [1, 2, 3, 4],
+      gram: { '东北米': 155, '丝苗米': 150 },
+      water: { '东北米': [240, 430, 610, 790], '丝苗米': [270, 470, 660, 870] }
+    },
+    '香糯饭': { line: '香糯饭线', cups: [1, 2, 3, 4] },
+    '快煮饭': { line: '香糯饭线', cups: [1, 2, 3, 4] },
+    '糙米饭': { line: '糙米饭线', cups: [1, 2, 3, 4] },
+    '稀粥':   { line: '稀粥刻度', cups: [0.5, 1], water: [1100, 1670], gram: 150 },
+    '稠粥':   { line: '稠粥刻度', cups: [0.5, 1, 1.5], water: [620, 1080, 1630], gram: 150 }
+  };
+  var state = { func: '精华饭', rice: '东北米', cup: 2 };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function cupNum(c) { return c === 0.5 ? '½' : c === 1.5 ? '1½' : String(c); }
+  function cupLabel(c) { return cupNum(c) + ' 杯'; }
+
+  function buildOpts(el, values, current, key) {
+    if (!el) return;
+    el.textContent = '';
+    values.forEach(function (v) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'q-opt';
+      b.textContent = key === 'cup' ? cupLabel(v) : v;
+      b.setAttribute('aria-pressed', String(v === current));
+      b.addEventListener('click', function () {
+        state[key] = v;
+        if (key === 'func' && RECIPES[v].cups.indexOf(state.cup) < 0) {
+          state.cup = v.indexOf('粥') >= 0 ? 1 : 2;
+        }
+        render();
+      });
+      el.appendChild(b);
+    });
+  }
+
+  function render() {
+    var r = RECIPES[state.func];
+    var idx = r.cups.indexOf(state.cup);
+    if (idx < 0) { state.cup = r.cups[0]; idx = 0; }
+
+    buildOpts($('qFunc'), Object.keys(RECIPES), state.func, 'func');
+    $('qRiceRow').hidden = !r.rice;
+    if (r.rice) buildOpts($('qRice'), Object.keys(r.gram), state.rice, 'rice');
+    buildOpts($('qCup'), r.cups, state.cup, 'cup');
+
+    var mark = cupNum(state.cup);
+    var qMain = $('qMain');
+    qMain.textContent = '';
+    qMain.appendChild(document.createTextNode('加水至 '));
+    var em = document.createElement('em');
+    em.textContent = r.line + ' · ' + mark;
+    qMain.appendChild(em);
+
+    var waterArr = Array.isArray(r.water) ? r.water : (r.water && r.water[state.rice]);
+    if (waterArr) {
+      var w = waterArr[idx];
+      var g = r.rice ? r.gram[state.rice] * state.cup : r.gram * state.cup;
+      $('qSub').textContent = '水约 ' + w + 'g（≈' + w + 'ml）· 米约 ' + g + 'g。淘洗后直接加水到对应刻度即可，无需称重。';
+    } else {
+      $('qSub').textContent = '官方未给出该功能的称重换算，直接看内胆「' + r.line + '」第 ' + mark + ' 格，不得超过最高刻度。';
+    }
+
+    var rv = $('qRiceVal');
+    rv.textContent = '';
+    rv.appendChild(document.createTextNode(cupNum(state.cup)));
+    var small = document.createElement('small'); small.textContent = '杯';
+    rv.appendChild(small);
+    $('qRiceNote').textContent = r.rice
+      ? state.rice + ' · 约 ' + r.gram[state.rice] * state.cup + 'g'
+      : '以内胆刻度为准';
+  }
+  render();
+
+  // ---------- 折叠章节联动 ----------
+  var folds = Array.prototype.slice.call(document.querySelectorAll('.fold'));
+  var toggleAll = $('toggleAll');
+
+  function syncToggleAll() {
+    if (!toggleAll) return;
+    var anyClosed = folds.some(function (d) { return !d.open; });
+    toggleAll.textContent = anyClosed ? '全部展开' : '全部收起';
+  }
+  if (toggleAll) {
+    toggleAll.addEventListener('click', function () {
+      var anyClosed = folds.some(function (d) { return !d.open; });
+      folds.forEach(function (d) { d.open = anyClosed; });
+      syncToggleAll();
+    });
+  }
+  folds.forEach(function (d) { d.addEventListener('toggle', syncToggleAll); });
+
+  function openAndScroll(id) {
+    var d = document.getElementById(id);
+    if (!d) return;
+    d.open = true;
+    d.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open]'), function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); openAndScroll(el.getAttribute('data-open')); });
+  });
+
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var id = a.getAttribute('href').slice(1);
+      openAndScroll(id);
+      if (history.replaceState) history.replaceState(null, '', '#' + id);
+    });
+  });
+
+  // ---------- 目录高亮 ----------
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.fold[id]'));
+  var current = '';
+  function onScroll() {
+    var y = window.scrollY + 150;
+    var id = sections.length ? sections[0].id : '';
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].offsetTop <= y) id = sections[i].id;
+    }
+    if (id === current) return;
+    current = id;
+    links.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('active', on);
+      if (on && window.innerWidth <= 900) {
+        a.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      }
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { onScroll(); ticking = false; });
+  }, { passive: true });
+  window.addEventListener('resize', function () { current = ''; onScroll(); });
+  onScroll();
+
+  // ---------- 打印时展开全部 ----------
+  var openedByPrint = [];
+  window.addEventListener('beforeprint', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('details'), function (d) {
+      if (!d.open) { openedByPrint.push(d); d.open = true; }
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    openedByPrint.forEach(function (d) { d.open = false; });
+    openedByPrint = [];
+  });
+})();
+</script>
+</body>
+</html>

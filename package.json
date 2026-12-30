@@ -1,0 +1,10 @@
+{
+  "name": "home-manual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "家庭物品说明书 HTML 单文件集合，发布到 /Volumes/HOMESSD/web/manual/ 并自动生成目录页",
+  "scripts": {
+    "deploy": "node scripts/deploy.cjs",
+    "deploy:dry": "node scripts/deploy.cjs --dry-run"
+  }
+}
